@@ -1,0 +1,4 @@
+store_id,store_name,phone,email,street,city,state,zip_code
+1,Santa Cruz Bikes,8314764321,santacruz@gmail.com,3700 Portola Drive,Santa Cruz,CA,95060
+2,Baldwin Bikes,5163798888,baldwin@gmail.com,4200 Chestnut Lane,Baldwin,NY,11432
+3,Rowlett Bikes,9725305555,rowlett@gmail.com,8000 Fairway Avenue,Rowlett,TX,75088
